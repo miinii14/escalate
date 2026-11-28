@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Escalate.Api/Escalate.Api.csproj" />
+    <Project Path="src/Escalate.Application/Escalate.Application.csproj" />
+    <Project Path="src/Escalate.Domain/Escalate.Domain.csproj" />
+    <Project Path="src/Escalate.Infrastructure/Escalate.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Escalate.Domain.Tests/Escalate.Domain.Tests.csproj" />
+  </Folder>
+</Solution>

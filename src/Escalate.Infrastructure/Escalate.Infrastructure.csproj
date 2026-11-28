@@ -1,0 +1,6 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Escalate.Application\Escalate.Application.csproj" />
+  </ItemGroup>
+</Project>
